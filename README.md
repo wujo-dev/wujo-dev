@@ -1,15 +1,16 @@
-# Hi, I'm Jakub 👋
+# Wujo here 👋
 
-## a.k.a. Wujo
+I am an **Aspiring Game Developer** and **student** based in Lublin, Poland. And I really like video games, especially match-3, though Candy Crush has done irreparable damage to the genre >.<
 
-I am an **Aspiring Game Developer** and **student** based in Lublin, Poland. Amongst hundreds of hours put into Skyrim and games alike, I find myself enjoying match-3 the most...
+I have a big passion for game dev as well, especially UI/UX design. Although a colleague once described me as:
+> *"An idea guy that actually does something."*
 
-I describe myself as a "jack of all trades" in game development. A friend once called me:
-> *"The idea guy that actually does something."*
+## Active Projects
 
-Though I have a preference for combining game/level/quest design with strong **project management**, **documentation** skills, and coding/working on the engine, as much as I am able to. I believe that a well-written documentation is just as important any other aspect of the game :)
-
-[**📄 View my full verified CV**](./CV.md) or [here](./Resume.pdf)
+| Project | About |
+| :--- | :--- |
+| **[Project Skubany](https://github.com/wujo-dev/project-skubany/)** | Project for Cyberiada 2026. |
+| **[Master's Thesis](https://github.com/wujo-dev/thesis-claymation-game)** | On *claymation* in video games (not only theory but research-through-design as well!) |
 
 ## Tech Stack
 My primary engine is **Godot**, supported by a versatile toolset for 2D/3D art and verified agile workflows.
@@ -17,6 +18,7 @@ My primary engine is **Godot**, supported by a versatile toolset for 2D/3D art a
 ![Godot Engine](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Markdown](https://img.shields.io/badge/-Markdown-000000?style=flat-square&logo=Markdown&logoColor=white)
 
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
 ![Substance Painter](https://img.shields.io/badge/Substance_3D-228F08?style=for-the-badge&logo=adobe-substance-3d-painter&logoColor=white)
@@ -24,21 +26,10 @@ My primary engine is **Godot**, supported by a versatile toolset for 2D/3D art a
 
 ![Scrum](https://img.shields.io/badge/Scrum-Methodology-blue?style=for-the-badge&logo=scrumalliance&logoColor=white)
 ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-![Game Design Docs](https://img.shields.io/badge/Documentation-GDD-lightgrey?style=for-the-badge&logo=readme&logoColor=black)
+![Trello](https://img.shields.io/static/v1?label=&message=Trello%20board&logo=trello&logoColor=ffffff&color=0052CC)
+![Design Docs](https://img.shields.io/badge/Documentation-GDD-lightgrey?style=for-the-badge&logo=readme&logoColor=black)
 
-### Active Projects
-
-| Project | About |
-| :--- | :--- |
-| **[Sandomiria Demonicum](https://github.com/W00jo/sandomiria-demonicum)** | **Passion project.** An 80s-inspired Dark Fantasy game set in my hometown, *Sandomierz*. |
-| **Bachelor's Thesis** | On *claymation* in video games (not only theory but practical research too!) |
-
-## Community & Leadership
-I am passionate about organizing creative spaces for developers.
-
-* **Co-Organizer & Vice-President** in [Studenckie Koło Naukowe Cyberkultury](https://www.umcs.pl/pl/studenckie-kolo-naukowe-cyberkultury,31678.htm).
-* **Active participant** in Game Jams.
-* **Supporter of [Lublin GameDev](https://www.lublin-gamedev.pl).** I'm a regular attendee rooting for the Eastern Poland gamedev scene to go big! 🚀
+[**View my CV**](./CV.md) plz plz.
 
 <div align="left">
 
