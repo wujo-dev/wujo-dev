@@ -32,6 +32,6 @@ My primary engine is **Godot**, supported by a versatile toolset for 2D/3D art a
 
 <div align="left">
 
-[🎮 Itch.io](https://wuj0.itch.io) • [💼 LinkedIn](https://www.linkedin.com/in/jakubdwojcik) • [📧 Email Me](mailto:w00jcikjakub@gmail.com)
+[**Itch.io**](https://wuj0.itch.io) // [**LinkedIn**](https://www.linkedin.com/in/jakubdwojcik) // [Email me!!](mailto:w00jcikjakub@gmail.com)
 
 </div>
