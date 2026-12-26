@@ -1,6 +1,6 @@
 # Wujo here 👋
 
-I am an **Aspiring Game Developer** and **student** based in Lublin, Poland. And I really like video games, especially match-3, though Candy Crush has done irreparable damage to the genre >.<
+I am an anspiring **game dev** and **student** based in Lublin, Poland. And I really like video games, especially match-3, though Candy Crush has done irreparable damage to the genre >.<
 
 I have a big passion for game dev as well, especially UI/UX design. Although a colleague once described me as:
 > *"An idea guy that actually does something."*
