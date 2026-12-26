@@ -18,15 +18,14 @@ My primary engine is **Godot**, supported by a versatile toolset for 2D/3D art a
 ![Godot Engine](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Markdown](https://img.shields.io/badge/-Markdown-000000?style=flat-square&logo=Markdown&logoColor=white)
-
+![Markdown](https://img.shields.io/badge/Markdown-%23000000.svg?logo=markdown&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
 ![Substance Painter](https://img.shields.io/badge/Substance_3D-228F08?style=for-the-badge&logo=adobe-substance-3d-painter&logoColor=white)
 ![Aseprite](https://img.shields.io/badge/Aseprite-7D55EC?style=for-the-badge&logo=aseprite&logoColor=white)
 
 ![Scrum](https://img.shields.io/badge/Scrum-Methodology-blue?style=for-the-badge&logo=scrumalliance&logoColor=white)
 ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-![Trello](https://img.shields.io/static/v1?label=&message=Trello%20board&logo=trello&logoColor=ffffff&color=0052CC)
+![Trello](https://img.shields.io/badge/Trello-0052CC?logo=trello&logoColor=fff)
 ![Design Docs](https://img.shields.io/badge/Documentation-GDD-lightgrey?style=for-the-badge&logo=readme&logoColor=black)
 
 [**View my CV**](./CV.md) plz plz.
